@@ -3,6 +3,6 @@
 
 
 ## Teammitglieder:
-* Esra Aydın
+* 𝔼𝕤𝕣𝕒 𝔸𝕪𝕕ı𝕟
 * Kader Çakrak
 * Merve-Esra Seyfeli
