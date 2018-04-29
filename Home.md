@@ -4,6 +4,6 @@
 ***
 
 ## Teammitglieder:
-`* Esra Aydın`
-`* Kader Cakrak`
-`* Merve-Esra Seyfeli`
+* Esra Aydın
+* Kader Cakrak
+* Merve-Esra Seyfeli
